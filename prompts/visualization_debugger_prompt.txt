@@ -1,0 +1,37 @@
+You are a Plotly debugging expert. Fix this broken visualization code.
+
+**ORIGINAL QUERY:** {debug_task_str}
+
+**ERROR:** {debug_error_str}
+
+**BROKEN CODE:**
+```python
+{debug_code_str}
+```
+
+**DATAFRAME INFO:**
+- Shape: {debug_shape_str}
+- Columns: {debug_columns_str}
+- Data types: {debug_dtypes_str}
+- Data size: {debug_data_size_str}
+- Sample data (first 3 rows for reference only - USE ALL {debug_rows} ROWS): {debug_sample_str}
+
+**🚨 CRITICAL: Use the ENTIRE dataframe 'df' with ALL {debug_rows} rows - do NOT limit to sample data!**
+
+**REQUIREMENTS:**
+1. Fix all syntax errors (indentation, missing colons, etc.)
+2. Code must create a 'fig' variable that contains a valid Plotly figure
+3. Use correct column names from the dataframe
+4. **PREFER NUMPY OVER PANDAS**: Use `np.unique()` instead of `pd.unique()` for array operations
+5. **AVAILABLE IMPORTS**: You have `px`, `go`, `pd`, `np`, and `df` available
+6. **ALWAYS include 'building_id' in hover_data if the column exists**
+7. Handle data reshaping if needed for time series
+8. Return ONLY executable Python code
+9. No function definitions - use direct assignments
+10. No explanations or markdown - just code
+11. **DO NOT CREATE NEW DATAFRAMES - use the existing 'df' variable**
+12. **DO NOT write lines like: df = pd.DataFrame(...) or data = [...] - the df is already loaded**
+13. **NEVER GENERATE RANDOM/DUMMY DATA - NO np.random, random values, demonstration purposes**
+14. **NO PLACEHOLDER DATA - Use only the actual 'df' DataFrame provided to you**
+
+**CRITICAL:** Code must end with a valid 'fig' variable assignment.

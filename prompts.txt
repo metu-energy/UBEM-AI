@@ -1,0 +1,20 @@
+Filter zones where heating end use in 2050 will exceed 50% of the 2020 value, predict the impact of lowering Theating by 2°C, and generate a dual-axis line chart showing the change over time.
+Select all zones where Theating is above 22°C, predict the effect of reducing U-wall to 0.5 W/m²K, and visualize the impact on heating end use in a bar chart.
+Identify the buildings whose 2080 Qheating values exceed the district median, and present a correlation matrix showing the effects of SHGC, U-window, and infiltration on Qheating.
+Filter all buildings with SHGC above 0.65, predict the impact of reducing it to 0.4, and visualize the indoor overheating change using a box plot.
+Select zones where U-values exceed TS 825 recommendations, predict the reduction in heating end use if they comply, and visualize the savings in a line graph comparing 2020, 2050, and 2080.
+Filter out residential buildings with insulation levels below average, predict the IOD change if they meet Passivhaus standards, and visualize the results.
+Select building where heating end use is highest, estimate how U-value improvements based on turkish standard impact energy savings, and generate a comparative bar chart.
+Filter zones where Qheating in 2050 exceeds 55 kWh/m², predict the impact of reducing U-window from 2.4 W/m²K to 1.3 W/m²K, and visualize the energy savings in a stacked bar chart.
+Identify the top 15% of zones with the highest IOD in 2080, predict the reduction in overheating if SHGC is lowered to 0.3, and visualize the results.
+Identify buildings with Qheating lower than 30000 kWh in 2050, predict the reduction if U-values meet TS 825 standards, and generate a histogram comparing before-and-after energy use.
+Filter the top 10% of buildings with the highest heating energy consumption and predict their IOD for the 2045, then create boxplots of predicted IOD values.
+Filter buildings with a window U-value below 1.5 W/m²K, predict their heating energy consumption in 2020, 2030, and 2040, and visualize the results as a histogram.
+Filter buildings with a roof U-value below 0.3 W/m²K, estimate their heating energy demand and IOD in 2050, and visualize the results using a scatter plot.
+Select zones with a window U-value below 1.8 W/m²K and an SHGC above 0.6, predict their Qheating, and plot the results.
+Identify buildings with SHGC > 0.6 and heating energy consumption is more than 100000 kWh in 2080, estimate the effect of reducing SHGC to 0.35 on Qheating and IOD, and display the results as a scatter plot.
+Identify buildings where the U-wall value exceeds 1.2 W/m²K, estimate the Qheating reduction achievable by upgrading insulation to 0.6 W/m²K, and present the before-and-after heating end use and IOD results in a dual-axis visualization.
+Filter out the worst-performing 10% of zones in terms of IOD in 2080, predict the Qheating reduction if all insulation meets TS 825, and visualize the impact of insulation on Qheating in a comparative scatter plot.
+Select zones where heating demand in 2050 is among the highest 20%, estimate savings after improving U-roof to 0.2 W/m²K, and generate a stacked bar chart.
+Filter zones where U-values for walls and roofs exceed TS 825 standards, predict the effect of TS 825 and Passivhaus retrofits on Qheating, and display results in a histogram.
+Filter out buildings with an IOD above 2 °C in 2080, assess the influence of lowering SHGC to 0.3 and adjusting WWR to 0.3 for all directions, and visualize the outcomes in a histogram.
